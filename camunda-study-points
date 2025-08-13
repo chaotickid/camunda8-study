@@ -1,0 +1,135 @@
+Here’s a deep-dive roadmap of Camunda 8 topics — from beginner to advanced — covering exactly what to study so you understand the platform end-to-end.
+I’ve structured it in logical learning order so you can build progressively.
+
+1️⃣ Core Foundations
+Before touching the tools, understand the core concepts:
+BPMN 2.0 basics
+Tasks (Service, User, Script, Receive, Send)
+Events (Start, Intermediate, End, Boundary events)
+Gateways (Exclusive, Parallel, Inclusive, Event-based)
+Pools, lanes, and swimlanes
+Orchestration vs Choreography
+Workflow engine basics
+State machines
+Process instance lifecycle
+Job workers concept in Camunda 8
+
+2️⃣ Camunda 8 Architecture
+Study how components interact:
+Zeebe (Workflow engine)
+Cluster architecture
+Brokers, partitions, replication
+Operate (Monitoring & troubleshooting UI)
+Tasklist (User task management)
+Connectors (Reusable integration blocks)
+Optimize (Analytics & reporting)
+Camunda Modeler (Process design tool)
+Data flow: Model → Deploy → Execute → Monitor
+
+3️⃣ BPMN in Camunda 8 Context
+Understand how Camunda 8 interprets BPMN:
+Service Tasks with Job Workers
+User Tasks with Tasklist
+Message Events (correlation keys, message publishing)
+Timer Events (duration, date, cycles)
+Error Events (throwing and catching)
+Signal Events (broadcast communication)
+Call Activities (subprocess invocation)
+Event Subprocesses
+Multi-instance activities (sequential vs parallel)
+Escalation events
+
+4️⃣ Modeling Best Practices
+Modular BPMN design
+Naming conventions
+Reusability with Call Activities
+Error handling and retries
+Long-running process patterns
+Compensation (undo operations)
+
+5️⃣ Deployment & Execution
+Deploying BPMN diagrams to Zeebe
+Using the Camunda CLI (zbctl)
+Managing process versions
+Starting process instances
+Publishing messages
+Setting & updating variables
+
+6️⃣ Job Workers
+Creating workers in:
+Java
+Spring Boot
+Node.js
+Other languages (Go, Python via gRPC)
+Worker lifecycle & polling mechanism
+Handling business logic
+Retries, backoff, and error handling
+Variable serialization/deserialization
+
+7️⃣ User Task Handling
+Tasklist UI usage
+Claiming, completing, and delegating tasks
+Passing form data
+External UI integration
+Using Form Builder in Camunda 8
+
+8️⃣ Connectors
+Out-of-the-box connectors (HTTP, Kafka, REST, etc.)
+Custom connector development
+Authentication in connectors
+Error handling in connectors
+
+9️⃣ Messages & Events
+Message correlation (correlation key)
+Event-based gateways
+Publish/subscribe patterns
+Integration with external systems via messaging
+
+🔟 Error & Incident Handling
+BPMN Error Events
+Technical incidents in Operate
+Incident resolution workflows
+Retry vs escalation
+Dead-letter handling patterns
+
+1️⃣1️⃣ Optimize & Monitoring
+Using Operate for:
+Process instance inspection
+Variable tracking
+Incident resolution
+Using Optimize for:
+KPI tracking
+Bottleneck analysis
+Process performance dashboards
+
+1️⃣2️⃣ Advanced Topics
+Multi-Tenancy in Camunda 8
+Security
+Authentication (OAuth, API keys)
+Authorization (roles, permissions)
+Scaling
+Zeebe cluster configuration
+Partition tuning
+Sagas & Distributed Transactions
+Event-Driven Orchestration
+Hybrid cloud deployments
+
+1️⃣3️⃣ Integration Patterns
+Orchestrating microservices
+Using Kafka/RabbitMQ with Camunda 8
+REST API integrations
+Calling external APIs from workflows
+Integration with databases
+
+1️⃣4️⃣ DevOps & CI/CD
+BPMN diagram versioning in Git
+Automated deployments to Zeebe
+Using Helm charts for Camunda 8 on Kubernetes
+Monitoring Zeebe with Prometheus + Grafana
+Backup & restore strategies
+
+1️⃣5️⃣ Testing & Quality
+Unit testing workers
+Workflow integration tests
+Mocking services
+Test containers for Zeebe
